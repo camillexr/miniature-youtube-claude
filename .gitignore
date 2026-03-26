@@ -1,0 +1,24 @@
+# Clés API et variables d'environnement
+.env
+.venv/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Config locale Claude Code
+.claude/settings.local.json
+
+# Contenu personnel
+CLAUDE.md
+.claude/skills/miniature-youtube/assets/headshots/*.png
+.claude/skills/miniature-youtube/assets/headshots/*.jpg
+
+# Miniatures générées
+workspace/
+.claude/skills/miniature-youtube/references/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
